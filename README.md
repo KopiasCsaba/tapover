@@ -35,7 +35,7 @@ button underneath doesn't fire.
 ## Download
 
 Get the latest APK from the [Releases](../../releases) page.
-F-Droid: coming soon.
+F-Droid: [coming soon](https://gitlab.com/fdroid/fdroiddata/-/merge_requests/58009).
 
 [<img src="docs/assets/badges/obtainium.png" height="60" alt="Get it on Obtainium">](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/KopiasCsaba/tapover)
 
